@@ -1,5 +1,6 @@
 <template>
   <div class="container">
+    
   <nav>
     <router-link to="/">เพิ่มข้อมูลสินค้า</router-link> |
     <router-link to="/show_data">แสดงข้อมูล</router-link>
